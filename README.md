@@ -4,7 +4,6 @@ Web エンジニアをやっています。最近は、IAM（Identity and Access
 
 - Social: [Linkedin](https://www.linkedin.com/in/mryhryki/), [X](https://x.com/mryhryki)
 - Output: [Zenn](https://zenn.dev/mryhryki), [Techpit](https://techpit.intloop.com/courses/111), [SpeakerDeck](https://speakerdeck.com/mryhryki)
-- Hobby App: [Image Markup](https://github.com/mryhryki/image-markup)
 - Career:
   - 2023年〜: [キャディ株式会社](https://caddi.com/)
   - 2019年〜2023年: [コネヒト株式会社](https://www.connehito.com/)
