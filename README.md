@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Web エンジニアをやっています。最近は、IAM（認証・認可）領域を中心に開発しています。
+Web エンジニアをやっています。最近は、IAM（Identity and Access Management）領域を中心に開発しています。
 
 - Social: [Linkedin](https://www.linkedin.com/in/mryhryki/), [X](https://x.com/mryhryki)
 - Output: [Zenn](https://zenn.dev/mryhryki), [Techpit](https://techpit.intloop.com/courses/111), [SpeakerDeck](https://speakerdeck.com/mryhryki)
