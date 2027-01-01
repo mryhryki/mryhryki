@@ -4,8 +4,8 @@ Web エンジニアをやっています。最近は、IAM（Identity and Access
 
 - アウトプット: [Zenn](https://zenn.dev/mryhryki), [Techpit](https://techpit.intloop.com/courses/111), [SpeakerDeck](https://speakerdeck.com/mryhryki)
 - <details><summary>経歴</summary><ul>
-  <li>2023年〜: <a href="https://caddi.com/">キャディ株式会社</a></li>
-  <li>2019年〜2023年: <a href="https://www.connehito.com/">コネヒト株式会社</a></li>
+  <li>2023年〜: <a href="https://caddi.com/">キャディ株式会社</a> (<a href="https://caddi.tech/search?q=mryhryki">Tech Blog</a>)</li>
+  <li>2019年〜2023年: <a href="https://www.connehito.com/">コネヒト株式会社</a> (<a href="[https://caddi.tech/search?q=mryhryki.com](https://tech.connehito.com/search?q=mryhryki)">Tech Blog</a>)</li>
   <li>2017年〜2019年: <a href="https://www.integrity-healthcare.co.jp/">株式会社インテグリティ・ヘルスケア</a></li>
   <li>2014年〜2017年: SIer</li>
   <li>2004年〜2014年: 航空自衛隊<ul>
